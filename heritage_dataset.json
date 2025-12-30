@@ -1,0 +1,814 @@
+[
+  {
+    "category": "Heritage Places",
+    "intent": "INTENT_HERITAGE_QUERY",
+    "items": [
+      {
+        "name": "Taj Mahal",
+        "explain": "Commissioned in 1632 CE by Mughal Emperor Shah Jahan as a mausoleum for his beloved wife Mumtaz Mahal. Construction took ~22 years (1632–1653) with thousands of artisans, stonecutters and craftspeople from across Asia. The chief designer is commonly attributed to Ustad Ahmad Lahauri but the project was a huge collaborative empire-level effort.",
+        "description": "A masterpiece of Mughal architecture built in white Makrana marble, the Taj Mahal is famed for its perfect symmetry, the central onion dome (about 73 m high), four slender minarets, pietra dura inlay work, calligraphy, and the charbagh garden layout. It changes color subtly with sunlight and is considered a symbol of eternal love. 🕊️🏛️",
+        "architecture_details": "Charbagh garden aligned north-south; central mausoleum on raised plinth; octagonal interior chamber with cenotaphs; true graves in crypt below. Materials: Makrana marble, semi-precious inlays (lapis, jasper, carnelian). Calligraphy panels use Qur'anic verses, sized to appear uniform when viewed from below.",
+        "location": "Agra, Uttar Pradesh, India",
+        
+        "history": "The Taj Mahal was commissioned in 1632 CE by the Mughal Emperor Shah Jahan in memory of his beloved wife Mumtaz Mahal, who died during childbirth. Construction continued for 22 years (1632–1653). More than 20,000 artisans, craftsmen, calligraphers, engineers, and workers from across India and Asia contributed. The Taj Mahal represents the highest achievement of Mughal architecture, blending Persian, Islamic, Central Asian, and Indian styles into one masterpiece.",
+
+        "why_built": "It was built as the mausoleum of Mumtaz Mahal. Shah Jahan deeply loved her, and after her death he wanted to create a monument that would forever symbolize his grief and eternal love. The Taj Mahal is often called 'the monument of eternal love.'",
+
+        "builder": "The Taj Mahal was built under the order of Emperor Shah Jahan. He gathered the best architects from India, master designers from Persia, and highly skilled craftsmen from Turkey and Central Asia.",
+
+        "start_year": "Construction officially began in 1632 CE, around one year after Mumtaz Mahal’s death.",
+
+        "construction_time": "The entire project took around 22 years. The main mausoleum was completed in 1648, while the full complex including the garden, mosque, and gateway was finished in 1653.",
+
+        "years_to_build": "The construction spanned 21–22 years as different parts like the charbagh gardens, minarets, mosque, jawab building, and gateways were completed in phases.",
+
+        "chief_architect": "Historians believe the chief architect was Ustad Ahmad Lahauri. Some accounts mention that the design was a collaborative effort involving experts like Ismail Effendi (Turkey), Ustad Isa (Persia), and the master calligrapher Amanat Khan.",
+
+        "artisans": "Over 20,000 skilled workers took part, including stonecutters, masons, marble polishers, carpenters, sculptors, inlay artists, calligraphers, and engineers.",
+
+        "workers_origin": "Craftsmen came from regions including Rajasthan, Punjab, Multan, as well as Persia (Iran), Turkey, Samarkand, Bukhara, and other parts of Central Asia.",
+
+        "purpose": "Its primary purpose was to serve as Mumtaz Mahal’s mausoleum. At the same time, Shah Jahan intended it as a symbol of eternal love and as a display of Mughal wealth, power, and unmatched architectural excellence.",
+
+        "description": "The Taj Mahal is a perfectly symmetrical white marble mausoleum with a grand 73-meter central dome, four minarets, Persian-style charbagh gardens, a long reflecting pool, intricate pietra dura inlay work, and beautiful Qur’anic calligraphy. Its white marble changes shades with the sunlight, giving it a dreamlike appearance throughout the day.",
+
+        "marble": "The structure is made of high-quality white Makrana marble from Rajasthan. This marble is known for its durability, natural shine, and slight translucency that allows soft light to pass through.",
+
+        "symmetry": "The Taj Mahal is globally admired for its perfect symmetry. Every element—minarets, fountains, arches, windows, gardens, and water channels—is mirrored on both sides. Even the calligraphy and decoration are proportionally adjusted to maintain flawless optical balance.",
+
+        "height": "The central dome rises to about 73 meters (240 ft). The dome is topped with a large finial originally made of solid gold, later replaced with a bronze-gold alloy.",
+
+        "minarets": "The complex features four minarets, each around 40 meters tall, placed at the four corners of the marble plinth to enhance symmetry and provide a sense of balance.",
+
+        "charbagh": "The Charbagh garden is a Persian-style 'Paradise Garden' divided into four parts, symbolizing the Islamic concept of heaven. Water channels represent the rivers of paradise.",
+
+        "reflecting_pool": "A long reflecting pool runs along the central pathway. It captures a mirror-like reflection of the Taj Mahal, making it one of the world's most iconic photography spots.",
+
+        "pietra_dura": "Pietra dura is a decorative technique where precious and semi-precious stones like lapis lazuli, jade, coral, turquoise, jasper, carnelian, and malachite are inlaid into marble to create floral and geometric patterns. Over 30 stones were used.",
+
+        "calligraphy": "The calligraphy was created by master artist Amanat Khan. Verses from the Qur’an are written using the elegant Thuluth script. The size of the letters increases with height to maintain perfect optical proportion.",
+
+        "color_change": "The marble appears pinkish at sunrise, bright white during the day, and golden-orange at sunset. Under a full moon, the monument glows silver. This effect is due to the marble’s light-reflecting and light-absorbing properties.",
+
+        "architecture": "The Taj Mahal combines Mughal, Persian, Islamic, and Indian architectural elements. Key features include the dome-on-cube design, iwans, a high plinth, symmetrical minarets, massive archways, and delicate marble carvings.",
+
+        "platform": "The mausoleum stands on a massive raised white marble platform that protects it from flooding and soil erosion and gives it a floating appearance.",
+
+        "minaret_tilt": "The minarets were intentionally built with a slight outward tilt (approximately 3.5 cm) so that in the event of an earthquake or collapse, they would fall away from the main structure.",
+
+        "chamber_shape": "The central inner chamber has an octagonal shape (eight-sided) representing Islamic architectural geometry. It contains decorative cenotaphs of Mumtaz Mahal and Shah Jahan.",
+
+        "cenotaphs": "Cenotaphs are ornamental, symbolic tombs placed for visitors. They do not contain the actual bodies.",
+
+        "real_graves": "The real graves of Shah Jahan and Mumtaz Mahal lie in a sealed lower crypt beneath the main chamber, which is not open to the public.",
+
+        "stones_used": "More than 30 semi-precious stones were used including jade, malachite, turquoise, jasper, crystal, lapis lazuli, carnelian, and mother of pearl.",
+
+        "location": "The Taj Mahal is located on the south bank of the Yamuna River in Agra, Uttar Pradesh, India.",
+
+        "city": "Agra, which was a major capital of the Mughal Empire.",
+
+        "state": "It is located in the Indian state of Uttar Pradesh.",
+
+        "built_by": "The fifth Mughal Emperor, Shah Jahan.",
+
+        "year": "Constructed between 1632 and 1653 CE.",
+
+        "start": "Construction officially began in 1632.",
+
+        "completion": "The entire complex, including the mosque, jawab, and gardens, was completed in 1653.",
+
+        "significance": "The Taj Mahal is considered the finest example of Mughal architecture and is celebrated globally as a cultural, historical, architectural, and emotional landmark representing love and artistic mastery.",
+
+        "unesco_year": "It was designated a UNESCO World Heritage Site in 1983.",
+
+        "world_wonder": "It is recognized as one of the New Seven Wonders of the World due to its perfect symmetry, marble glow, engineering brilliance, minaret design, and exceptional artistry.",
+
+        "symbol_of_love": "Since it was built by Shah Jahan in memory of Mumtaz Mahal, it is globally regarded as the 'Symbol of Eternal Love.'",
+
+        "famous": "Its stunning architecture, romantic story, engineering excellence, and global cultural influence make it one of the world’s most iconic monuments.",
+
+        "fun_fact": "The original finial atop the central dome was made of pure gold, later replaced with a bronze-golden alloy during restoration.",
+
+        "minaret_reason": "The outward lean of the minarets is an intentional earthquake-resistant engineering technique developed by Mughal architects.",
+
+        "construction_details": "On-site workshops were created for marble cutting, stone polishing, inlay work, calligraphy, metalwork, and carpentry. Around 1,000 elephants were used to transport materials from across India and Asia.",
+
+        "elephants": "Approximately 1,000 elephants carried Makrana marble and semi-precious stones from distant regions.",
+
+        "workshops": "Specialized workshops for stone carving, metalwork, marble polishing, inlay work, and calligraphy training were set up near the construction site.",
+
+        "craftsmen_origin": "Master craftsmen were invited from Persia (Iran), Ottoman Turkey, Samarkand, Bukhara, Baghdad, and various regions of India.",
+
+        "materials": "Materials included Makrana marble, red sandstone, brick-lime mortar, gold, bronze, and a variety of semi-precious stones such as jade, onyx, quartz, and jasper.",
+
+        "stone_types": "Over 30 types of stones: jasper, jade, crystal, amethyst, lapis lazuli, turquoise, coral, carnelian, agate, malachite, and mother of pearl.",
+
+        "used_marble": "Makrana marble, known for its semi-translucency and durability of over 500 years.",
+
+        "sandstone": "Red sandstone was used in the mosque, jawab, and outer buildings, which is a signature material of Mughal architecture.",
+
+        "cultural_importance": "The Taj Mahal is embedded in literature, poetry, world history, cinema, and art as an eternal symbol of love, beauty, and human craftsmanship. It is one of India’s strongest cultural identities.",
+
+        "literature_importance": "For centuries, poets, writers, and travelers have described it as a romantic, spiritual, and emotional symbol.",
+
+        "tourism_importance": "It attracts 7–8 million visitors per year and remains India’s most visited heritage monument.",
+
+        "visiting_info": "The Taj Mahal is open from sunrise to sunset, except Fridays. Night viewing is allowed on full moon nights and two nights before and after.",
+
+        "opening_time": "Opens at sunrise (around 6:00 AM).",
+
+        "closing_time": "Closes at sunset (around 6:30 PM depending on season).",
+
+        "closed_day": "Closed every Friday for prayers.",
+
+        "night_viewing": "Permitted on full moon night and two nights before and after, offering a stunning moonlit view.",
+
+        "entry_gates": "Three entry gates: East Gate, West Gate, and South Gate (mainly used as exit).",
+
+        "myths": "Popular myths include the Black Taj Mahal plan and cutting workers' hands, but none have historical proof.",
+
+        "black_taj": "A legend suggests Shah Jahan wanted to build a 'Black Taj Mahal' across the river, but archaeological evidence does not confirm this.",
+
+        "workers_hands": "There is no historical evidence that workers' hands were cut off; this story is purely a romanticized myth.",
+
+        "protection": "To protect it from pollution, the government created the Taj Trapezium Zone (TTZ) which restricts polluting industries and vehicles around the monument.",
+
+        "ttz": "The Taj Trapezium Zone covers 10,400 sq km and is designated as an eco-sensitive area to minimize air pollution.",
+
+        "pollution_protection": "Diesel vehicles are banned near the monument, electric buses operate, and continuous air quality monitoring is performed.",
+
+        "mud_pack": "The Archaeological Survey of India uses a Multani Mitti (Fuller’s Earth) mud pack to clean the marble and restore its whiteness by removing accumulated pollutants.",
+
+        "marble_cleaning": "Marble turns yellow due to sulfur pollutants, dust, and humidity, so periodic cleaning is essential to preserve its shine.",
+        "year": "1632–1653 CE",
+        "built_by": "Shah Jahan",
+        "significance": "A UNESCO World Heritage Site (1983). Universal symbol of love, high point of Mughal stonework, and major cultural/tourism icon for India. 🌍",
+        "fun_fact": "The four minarets lean slightly outward — intentionally — so that in case of collapse they fall away from the central tomb."
+      },
+      {
+        "name": "Red Fort",
+        "history": "Built by Shah Jahan between 1638–1648 when the Mughal capital moved to Shahjahanabad (Old Delhi). The Fort functioned as the political and ceremonial center of Mughal power for nearly 200 years.",
+        "description": "Massive red-sandstone citadel with enclosing walls, gateways (Lahori Gate, Delhi Gate), palaces (Diwan-i-Aam, Diwan-i-Khas), private royal quarters and gardens following Mughal charbagh-inspired layouts. It combines fortification with luxurious palace architecture. 🧱🏰",
+        "architecture_details": "Irregular octagon shape, moat originally connected to Yamuna. Interiors include marble inlay work, water channels (Nahr-i-Bihisht) and ornate pavilions. British altered some structures during colonial period; ASI manages restoration now.",
+        "location": "Old Delhi, Delhi, India",
+        "built_by": "Shah Jahan",
+        "year": "1638–1648 CE",
+        
+        "significance": "Symbol of Mughal imperial authority and modern Indian independence (flag hoisting tradition on 15 August). UNESCO World Heritage (2007). 🇮🇳",
+        "fun_fact": "The famous Diwan-i-Khas once housed a silver throne and a stream (Nahr-i-Bihisht) flowed through palace corridors for cooling.",
+
+        "what is it": "A 17th-century fortified royal residence of Mughal emperors.",
+
+        "why built": "Created by Shah Jahan when he moved his capital to Shahjahanabad.",
+
+        "when built": "Construction started in 1638 and finished in 1648.",
+
+        "architecture style": "Features Mughal, Persian, and Timurid design elements using red sandstone.",
+
+        "famous structures": "Lahori Gate, Diwan-i-Aam, Diwan-i-Khas, Rang Mahal, Moti Masjid.",
+
+        "located": "Situated in Old Delhi near Chandni Chowk.",
+
+        "independence day link": "The national flag is hoisted here every 15 August since 1947.",
+
+        "unesco status": "Recognized as a UNESCO World Heritage Site in 2007.",
+
+        "original name": "Originally called Qila-e-Mubarak.",
+
+        
+
+        "why called red fort": "Because it is built mainly from red sandstone.",
+
+        "duration": "Took around 10 years (1638–1648).",
+
+        "original purpose": "Served as the main royal residence and administrative center of Mughal emperors.",
+
+        "how big is it": "Covers about 255 acres with massive walls up to 33 meters high.",
+
+        "main gate": "The Lahori Gate is the primary entrance used today.",
+
+        "sound and light show": "A popular evening show narrating the fort’s history.",
+
+        "why built in delhi": "Shah Jahan shifted the Mughal capital from Agra to Delhi (Shahjahanabad).",
+
+        "river link": "Originally stood beside the Yamuna River which acted as a natural defense.",
+
+        "was it attacked": "Yes, it was captured by British forces in 1857 during the rebellion.",
+
+        "british modifications": "Many original Mughal buildings were destroyed or altered by the British army.",
+
+        "how many gates": "Three main gates — Lahori Gate, Delhi Gate, and Water Gate.",
+
+        "why flag hoisted here": "Chosen as a symbol of independence; PM hoists the flag every 15 August.",
+
+        "what is diwan i aam": "Hall of Public Audience where the emperor heard petitions.",
+
+        "what is diwan i khas": "Hall of Private Audience, once home to the Peacock Throne.",
+
+        "peacock throne story": "The legendary jewel-studded throne was looted by Persians in 1739.",
+
+        "nahr i bihisht": "A stream of paradise — water channels running through palaces for cooling.",
+
+        "fort shape": "Designed as an irregular octagon for strategic defense.",
+
+        "why moat filled": "The moat was connected to the Yamuna for extra protection.",
+
+        "famous markets": "The fort has a heritage market called Meena Bazaar.",
+
+        "military use": "British and later Indian forces used areas of the fort as barracks.",
+
+        "museum inside": "Houses museums about Mughal, colonial, and freedom movement history.",
+
+        "architectural style mix": "Combines Persian, Timurid, Mughal, and Indian elements.",
+
+        "why important now": "Central to India’s independence celebrations and national identity.",
+
+        "is it fully original": "Some portions rebuilt due to damage from wars and colonial occupation.",
+
+        "unesco reason": "Recognized for its unique fusion architecture and historical importance.",
+
+        "when opened to public": "Opened as a heritage site post-independence."
+      },
+      {
+        "name": "Hampi",
+        "history": "Capital of the Vijayanagara Empire (founded c. 1336 CE). Hampi reached its zenith in 14th–16th centuries as a major trade, religious and cultural center before falling after the Battle of Talikota (1565).",
+        "description": "Vast archaeological landscape of temples, royal complexes, stone chariot, musical pillars and boulder-strewn hills. Dravidian architecture with unique engineering like resonant pillars and monolithic sculptures. 🏞️🛕",
+        "architecture_details": "Key monuments: Virupaksha Temple (still active), Vittala Temple (stone chariot, 56 musical pillars), Lotus Mahal, Elephant Stables, Royal Enclosures. Built mainly in granite, adaptation to rocky terrain is remarkable.",
+        "location": "Bellary (Vijayanagara) district, Karnataka, India",
+        "built_by": "Vijayanagara rulers (Harihara & Bukka and successors)",
+        "year": "c. 14th–16th centuries",
+        "significance": "UNESCO World Heritage Site; testament to South Indian Dravidian architecture and pre-modern urban planning. 🏺",
+        "fun_fact": "The Vittala Temple's stone chariot is a celebrated symbol — an intricately carved shrine made entirely from stone that looks like a movable chariot.",
+        "what is it": "A historic ruined city known for temples, sculptures, and Vijayanagara architecture.",
+        "which dynasty": "Capital of the Vijayanagara Empire.",
+        "story behind it": "Once a wealthy 14th–16th century empire later destroyed in 1565.",
+        "ramayana link": "Identified with Kishkindha where Ram met Hanuman.",
+        "main temples": "Virupaksha Temple, Vittala Temple, Stone Chariot, Lotus Mahal.",
+        "architecture style": "Dravidian stone architecture with carved monoliths and pillared halls.",
+        "located": "Located in northern Karnataka near the Tungabhadra River.",
+        "unesco status": "Listed as a UNESCO World Heritage Site for exceptional ruins.",
+        "musical pillars": "Vittala Temple pillars produce musical tones when tapped.",
+        "why called hampi": "The name comes from 'Pampa', another name for Goddess Parvati connected to the river.",
+        "river importance": "The Tungabhadra River supported trade, agriculture, and temple life in Hampi.",
+        "who founded city": "Brothers Harihara and Bukka founded the Vijayanagara Empire in the 14th century.",
+        "world heritage reason": "Recognized for exceptional temple architecture, urban planning, and historical significance.",
+        "hampi market history": "Bazaar streets sold gems, horses, silk, and spices during Vijayanagara times.",
+        "what destroyed city": "The city was looted and destroyed after the Battle of Talikota (1565).",
+        "stone chariot meaning": "A carved shrine dedicated to Garuda, designed to look like a ceremonial chariot.",
+        "musical pillars reason": "Made using special stone density and precise carving that vibrates musical notes.",
+        "why so many boulders": "The landscape is formed from ancient granite rocks eroded over millions of years.",
+        "royal enclosures": "Area that housed the king’s palace, durbar halls, and water tanks.",
+        "queens bath": "A royal bathing complex with corridors and ornate arches.",
+        "elephant stables": "A row of domed chambers built to house royal elephants.",
+        "lotus mahal feature": "A blend of Indo-Islamic architecture with lotus-shaped arches.",
+        "victory pillar": "The Mahanavami Dibba was used for ceremonial processions and celebrations.",
+        "is hampi safe now": "Yes, it is a fully protected archaeological and tourist site.",
+        "best time to visit": "October to February when the weather is pleasant.",
+        "why temples abandoned": "After the empire fell, people migrated, leaving the temples uncared for.",
+        "kings balance": "A stone structure where kings were weighed against gold and grains for charity.",
+        "yoga capital": "Hampi is now popular among global yoga and backpacker communities.",
+        "virupaksha temple specialty": "One of the oldest functioning temples since the 7th century.",
+        "how large is hampi": "Covers around 41 sq km with hundreds of monuments.",
+        "religious importance": "Associated with Kishkindha from the Ramayana and Hanuman’s birth.",
+        "is stone chariot movable": "No, it looks movable but is entirely carved from stone.",
+        "coronation platform": "Kings celebrated festivals and military victories on the Mahanavami Dibba.",
+        "hindu-muslim architecture mix": "Some structures show Persian arches combined with Indian pillars.",
+        "why unesco protects it": "Due to its outstanding cultural value and ancient urban ruins.",
+        "hampi festival": "An annual cultural festival showcasing dance, music, and heritage.",
+        "unique sculpture": "Monolithic figures like Sasivekalu Ganesha and Lakshmi Narasimha statue."
+      },
+      {
+        "name": "Qutub Minar",
+        "history": "Construction began c. 1192–1193 CE by Qutb-ud-din Aibak, continued by Iltutmish and later repaired by Firoz Shah Tughlaq. It commemorates the establishment of Muslim rule in Delhi.",
+        "description": "A tapering 73 m tall brick minaret with five storeys, balconies, intricate carvings and inscriptions mixing Qur'anic text and ornamental motifs. Sits within a complex that includes the Iron Pillar and Quwwat-ul-Islam Mosque. 🕌🗼",
+        "architecture_details": "Built of red sandstone and marble; 379-step internal spiral stair. Surrounding monuments show early Indo-Islamic architectural synthesis using recycled temple materials.",
+        "location": "Mehrauli, Delhi, India",
+        "built_by": "Qutb-ud-din Aibak (begun), completed by Iltutmish",
+        "year": "c. 1193–1220 CE",
+        "significance": "UNESCO World Heritage Site; marks a major cultural and architectural transition in medieval northern India. 📜",
+        "fun_fact": "The nearby Iron Pillar (4th century CE) is famous for its rust-resistant composition and ancient inscription praising a Gupta king.",
+        "what is it": "A tall stone minaret marking the start of Muslim rule in India.",
+        "when built": "Construction began in 1192 by Qutb-ud-din Aibak and expanded by Iltutmish.",
+        "height": "Stands at about 73 meters.",
+        "material used": "Built using red sandstone and marble with Quranic inscriptions.",
+        "architecture style": "Indo-Islamic architecture with carved balconies and fluted shafts.",
+        "famous nearby structures": "Iron Pillar, Alai Darwaza, Quwwat-ul-Islam Mosque.",
+        "unesco status": "Part of the Qutub Complex UNESCO World Heritage Site.",
+        "iron pillar fact": "The iron pillar nearby has not rusted for over 1600 years.",
+        "why built": "Built to celebrate the establishment of Muslim rule in Delhi.",
+        "who completed it": "Iltutmish completed most of the tower after Aibak’s death.",
+        "how many floors": "Five storeys with balconies at each level.",
+        "why different colors": "Upper storeys used marble while lower storeys used red sandstone.",
+        "earthquake repairs": "Firoz Shah Tughlaq and Sikandar Lodi repaired the tower after quakes.",
+        "verses used": "Quranic inscriptions decorate its outer walls.",
+        "why tapering shape": "This design gives stability to tall structures.",
+        "how many steps": "There are 379 internal steps to reach the top (now closed to public).",
+        "public access closed why": "Access stopped after a tragic stampede in 1981.",
+        "which empire": "Built during the Delhi Sultanate period.",
+        "what is alai minar": "An unfinished taller minar attempted by Alauddin Khilji.",
+        "what is quwwat ul islam": "The first mosque in Delhi built near the minar using reused temple pillars.",
+        "pillar carvings": "Fine Arabic, Nagari, and floral carvings visible on reused temple stones.",
+        "why iron pillar famous": "Because it has not rusted for over 1600 years due to its unique composition.",
+        "is qutub minar leaning": "Yes, it has a slight tilt believed to be natural settlement.",
+        "when became heritage site": "Listed as a UNESCO World Heritage Site in 1993.",
+        "architectural influence": "Shows early Indo-Islamic synthesis after temple material reuse.",
+        "height significance": "It was one of the tallest brick minarets of its time.",
+        "nearby tombs": "Includes tombs of Iltutmish, Alauddin Khilji, and Imam Zamin.",
+        "who restored top level": "British officer Major Smith added a cupola, later removed.",
+        "location importance": "Built on the site of ancient Hindu and Jain temples.",
+        "meaning of qutub": "Named after Qutb-ud-din Aibak; 'Qutb' also means 'pole' or 'axis'.",
+        "best time to visit": "Evenings for illumination and cooler weather.",
+        "why inscriptions vary": "Different rulers added storeys with their own inscriptions.",
+        "material reuse story": "Many pillars reused from 27 Hindu–Jain temples in the mosque nearby.",
+        "mosque significance": "Quwwat-ul-Islam mosque is said to be the earliest surviving mosque in India.",
+        "nearby attractions": "Alai Darwaza, Iron Pillar, Madarsa ruins, and Mehrauli Archaeological Park."
+      },
+      {
+        "name": "Sanchi Stupa",
+        "history": "Originally commissioned by Emperor Ashoka in the 3rd century BCE to house relics of the Buddha. Enlarged and decorated during later periods (Shunga, Satavahana).",
+        "description": "A hemispherical dome (anda) with a harmika and chhatra (umbrella) above, surrounded by four ornate carved toranas (gateways) depicting Jataka tales and Buddhist iconography. A classic model of Buddhist monument form. ☸️🕉️",
+        "architecture_details": "Stone railings, pradakshina path for circumambulation, and four intricately carved Toranas (north, south, east, west) which narrate Buddha's life through relief sculpture.",
+        "location": "Sanchi, near Vidisha, Madhya Pradesh, India",
+        "built_by": "Emperor Ashoka (original); ornamentation by later dynasties",
+        "year": "3rd century BCE (original)",
+        "significance": "One of the oldest and best-preserved Buddhist complexes in India; UNESCO World Heritage Site. Important for art history and early Buddhist architecture. 🧘‍♂️",
+        "fun_fact": "The Buddha is rarely shown in human form on the toranas; instead, symbols like the Bodhi tree, footprints and wheel represent him.",
+        "what is it": "One of the oldest stone Buddhist monuments built over relics of Buddha.",
+        "who built it": "Commissioned by Emperor Ashoka in the 3rd century BCE.",
+        "architecture style": "Features a hemispherical dome symbolizing enlightenment.",
+        "story behind it": "Constructed to spread and preserve Buddhist teachings.",
+        "gateways": "Famous for four carved toranas depicting Jataka tales.",
+        "located": "Situated in Madhya Pradesh near Vidisha.",
+        "symbolism": "Represents peace, dharma, and the path to nirvana.",
+        "unesco status": "Recognized as a UNESCO World Heritage Site in 1989.",
+        "why built": "Built to enshrine the sacred relics of Lord Buddha.",
+        "who discovered ruins": "Rediscovered and documented by British officer General Taylor in 1818.",
+        "why important": "Oldest surviving stone structure in India and a key Buddhist site.",
+        "meaning of stupa": "The mound symbolizes Buddha’s presence and the enlightened mind.",
+        "who restored it": "Restored by Sir John Marshall in the early 20th century.",
+        "why toranas unique": "They depict Jataka tales in detailed narrative sculptures.",
+        "why no buddha image": "Early Buddhist art used symbols (wheel, Bodhi tree, footprints).",
+        "why hemispherical shape": "Represents the universe and enlightenment.",
+        "what is harmika": "A square railing on top representing the heavenly realm.",
+        "what is chhatra": "A triple umbrella symbolizing protection and honor.",
+        "circumambulation meaning": "Devotees walk clockwise around the stupa to pay respect.",
+        "materials used": "Built with sandstone blocks carefully carved and assembled.",
+        "who spread buddhism here": "Mauryan emperor Ashoka helped promote Buddhism in this region.",
+        "why four gateways": "Symbolize entry from four directions and expansion of Buddhism.",
+        "north gate specialty": "Most detailed gateway with scenes from Buddha’s life.",
+        "buddhist symbolism": "Wheel represents dharma; lotus symbolizes purity.",
+        "monks lived where": "Nearby monasteries housed monks studying Buddhist teachings.",
+        "when abandoned": "Gradually declined after 12th century with fading Buddhism in India.",
+        "when gained importance again": "In the 19th and 20th centuries after archaeologists restored it.",
+        "unesco year": "Inscribed as UNESCO World Heritage Site in 1989.",
+        "famous inscription": "Ashokan pillar inscription, one of the earliest surviving Brahmi writings.",
+        "ashoka pillar feature": "Originally crowned with a lion capital, now only the shaft remains.",
+        "best time to visit": "Winter months (October–March).",
+        "taxila connection": "Similar Buddhist educational and monastic tradition.",
+        "why animals carved": "Elephants represent Buddha’s conception; lions symbol power.",
+        "difference from other stupas": "Sanchi is the best-preserved example with fully intact gateways.",
+        "how large is it": "Stupa No.1 has a diameter of around 36 meters.",
+        "other stupas nearby": "Stupa 2 and Stupa 3 also exist, each with relics and carvings."
+      }
+    ]
+  },
+  {
+    "category": "Festivals",
+    "intent": "INTENT_FESTIVAL_QUERY",
+    "items": [
+      {
+        "name": "Diwali",
+        "description": "Deepavali — the five-day Festival of Lights celebrated across India and the Indian diaspora. Symbolizes victory of light over darkness, knowledge over ignorance, and good over evil. Homes are cleaned, lamps (diyas) are lit, rangoli made, sweets exchanged and families gather. 🪔✨",
+        "history": "Rooted in multiple regional legends: return of Rama to Ayodhya after exile (Ramayana), Krishna's victory over Narakasura in some regions; also linked to Lakshmi worship for prosperity. Evolved over centuries with layered meanings across communities.",
+        "rituals": "Dhanteras (wealth rituals), Choti Diwali/Holika, Lakshmi Puja (main Diwali night), Govardhan Puja, Bhai Dooj. Activities include lighting oil lamps, fireworks (where permitted), family feasts and gift exchanges.",
+        "significance": "Cultural unity festival — bridges religious and social communities. Major economic period (shopping season) and strong emotional resonance as time for family reunions.",
+        "fun_fact": "Diwali business turnover in India is huge every year — retailers and markets prepare for this season months in advance. 🎁",
+        "what is it": "A festival of lights celebrating the victory of good over evil and light over darkness.",
+        "why celebrated": "Marks Lord Ram’s return to Ayodhya and also honors Goddess Lakshmi.",
+        "when celebrated": "Observed on Kartik Amavasya, usually in October or November.",
+        "main rituals": "Lighting diyas, Lakshmi puja, rangoli, sweets, and fireworks.",
+        "five days": "Dhanteras, Choti Diwali, Main Day, Govardhan Puja, Bhai Dooj.",
+        "importance": "Symbolizes prosperity, joy, family bonding, and new beginnings.",
+        "region variations": "South celebrates Naraka Chaturdashi; Bengal celebrates Kali Puja.",
+        "eco friendly way": "Use fewer crackers, natural diyas, and avoid plastic decorations.",
+        "why diyas used": "Diyas symbolize removing darkness and inviting positivity.",
+        "what is choti diwali": "The day before the main festival, linked to Krishna’s victory over Narakasura.",
+        "why rangoli made": "To welcome guests and Goddess Lakshmi.",
+        "why clean house": "Believed to attract prosperity and divine blessings.",
+        "what is dhanteras": "A day for purchasing gold or metal items for good luck.",
+        "why crackers burst": "Traditionally believed to drive away evil spirits.",
+        "who is worshipped": "Goddess Lakshmi and Lord Ganesha.",
+        "why date changes": "Based on the Hindu lunar calendar (Amavasya).",
+        "foods eaten": "Sweets like laddu, barfi, gujiya, and festive snacks.",
+        "eco friendly tips": "Use clay diyas, avoid crackers, and choose natural rangoli colors.",
+        "why lamps lit": "Lighting diyas represents removing darkness and welcoming positivity.",
+        "why five days": "Each day has its own meaning — wealth, cleansing, light, food, and family bonding.",
+        "why goddess lakshmi": "Lakshmi is the deity of wealth and prosperity, worshipped for blessings.",
+        "why new clothes": "Wearing new clothes symbolizes fresh beginnings and purity.",
+        "why sweets offered": "Sweets express joy, celebration, and sharing happiness.",
+        "why crackers used": "Originally believed to drive away evil and negative energies.",
+        "why business people open accounts": "Chopda Pujan marks the start of a new financial year for many traders.",
+        "why houses decorated": "Bright decorations are believed to welcome Goddess Lakshmi.",
+        "why rangoli at entrance": "Rangoli attracts positive energy and invites guests warmly.",
+        "why doors kept open": "Some families keep doors open to symbolically welcome Lakshmi.",
+        "main symbolism": "Represents the victory of light, truth, and knowledge.",
+        "why called festival of lights": "Because homes, streets, and temples are illuminated with diyas and lamps.",
+        "why amavasya night": "Lakshmi Puja is performed on the darkest night to bring light into life.",
+        "why clean surroundings": "Cleanliness represents purity and readiness to welcome blessings.",
+        "what is padwa": "The fourth day celebrates husband–wife bonding and prosperity.",
+        "what is bhaubeej": "Sisters pray for brothers’ long life and offer tilak ceremonies.",
+        "why kuber worshipped": "Kuber is the god of wealth and treasurer of gods.",
+        "why gold bought on dhanteras": "Gold symbolizes good fortune and is considered auspicious.",
+        "why choti diwali special": "Celebrates Krishna’s victory over Narakasura and preparation for main Diwali.",
+        "why some states celebrate kali puja": "Bengal honors Goddess Kali for protection and strength.",
+        "why diyas used instead of lights": "Clay diyas have traditional and spiritual significance.",
+        "why oil used in diyas": "Oil represents the burning away of ego and negativity.",
+        "what is annakoot": "A ritual on Govardhan Puja where many dishes are offered to Krishna.",
+        "why deities bathed in oil": "Oil baths symbolize purification and removal of negativity.",
+        "why lakshmi ganesh together": "Ganesha removes obstacles; Lakshmi gives prosperity.",
+        "why children play with sparklers": "Sparklers are safer and symbolize festive joy.",
+        "why business peaks": "Diwali is India's biggest shopping season for gold, sweets, and gifts.",
+        "why diyas at windows": "Believed to guide blessings and lost souls to light.",
+        "why cow worshipped": "On Govardhan, cows are honored for their agricultural contribution.",
+        "why panchanga read": "Some families read auspicious timings and future predictions.",
+        "why elder blessings": "Taking blessings marks respect and harmonious beginnings.",
+        "why gift exchange": "Sharing gifts strengthens relationships and spreads joy.",
+        "why temples crowded": "People visit temples seeking divine blessings for prosperity."
+      },
+      {
+        "name": "Holi",
+        "description": "Festival of Colors and Spring — people throw colored powders (gulal), sing, dance and celebrate the triumph of devotion and truth over evil. Marked by Holika Dahan (bonfire) the night before, signifying the burning of negativity. 🌈🔥",
+        "history": "Linked to stories of Prahlad and Holika and to Krishna–Radha legends in northern India (playful colors). Traditionally agricultural — celebration of spring harvest and renewal.",
+        "rituals": "Holika Dahan bonfire, Rangwali Holi with colored powders and water, community feasts, folk music, and regional sweets like gujiya and thandai (sometimes with bhang).",
+        "significance": "Breaks social barriers and fosters communal harmony as people smear colors and forgive past grievances.",
+        "fun_fact": "In Vrindavan & Mathura, Holi lasts weeks with traditional songs, dances and unique ritual variations. 🎶",
+        "what is it": "A festival of colors symbolizing love, joy, and the arrival of spring.",
+        "why celebrated": "Based on the story of Prahlad and Holika symbolizing victory of devotion.",
+        "when celebrated": "Observed on Phalguna Purnima, usually in March.",
+        "main rituals": "Playing with colors, Holika Dahan, music, and festive food.",
+        "famous foods": "Gujiya, thandai, malpua, and sweets.",
+        "safety tips": "Use natural colors and protect eyes and skin.",
+        "cultural aspect": "Different regions celebrate with folk dances, songs, and water colors.",
+        "who was holika": "A demoness who tried to kill Prahlad but was defeated by devotion.",
+        "what is holika dahan": "A bonfire ritual symbolizing the burning of evil.",
+        "why colors used": "Represents joy, spring, and breaking social boundaries.",
+        "natural colors meaning": "Safer for skin and eco-friendly.",
+        "when colors played": "On the second day called Dhulandi.",
+        "water balloons allowed": "Varies by community; many discourage unsafe use.",
+        "white clothes why": "Colors appear brighter on white attire.",
+        "famous places": "Mathura, Vrindavan, Barsana, Shantiniketan."
+      },
+      {
+        "name": "Navratri / Dussehra",
+        "description": "Nine nights devoted to the Goddess (Devi) culminating in Dussehra (Vijayadashami). Celebrations include fasting, devotional dance (Garba, Dandiya), and dramatic reenactments of Ramayana (Ramlila) ending in effigy burning of Ravana. 🌺🕉️",
+        "history": "Ancient cycle celebrating goddess power (Shakti) and the victory of Rama over Ravana. Regional forms: Durga Puja in Bengal (elaborate pandals and idols), Garba in Gujarat (dancing).",
+        "rituals": "Daily worship (aarti), community dance nights (Garba), immersion of idols (in Bengal), and Ramlila performances with effigy burning on Dussehra.",
+        "significance": "Celebrates divine feminine power, victory of good over evil, cultural expression via performance arts and community gatherings.",
+        "fun_fact": "Durga Puja in Kolkata is a major cultural event with thousands of artists, elaborate pandals and millions of visitors each year. 🎭",
+        "what is it": "A festival honoring Goddess Durga’s nine forms and the victory of good over evil.",
+        "why celebrated": "Marks Durga’s victory over Mahishasura and Ram’s victory over Ravan.",
+        "when celebrated": "Observed for nine days in Ashwin month; Dussehra is on the 10th day.",
+        "main rituals": "Garba, fasting, Durga puja, and Ram Leela performances.",
+        "dussehra meaning": "Symbolizes the triumph of Ram over Ravan.",
+        "cultural variations": "West India celebrates Garba; Bengal celebrates Durga Puja grandly.",
+        "importance": "Represents strength, devotion, discipline, and victory.",
+        "special foods": "Fasting foods like sabudana, kheer, fruits, and vrat recipes.",
+        "nine forms meaning": "Each day honors one avatar of Goddess Durga.",
+        "why nine days": "Represents nine divine powers that defeat negativity.",
+        "garba meaning": "A devotional dance honoring the Goddess.",
+        "dandiya meaning": "The dance symbolizes the battle between Durga and Mahishasura.",
+        "why ravan effigy burnt": "Represents destruction of evil and ego.",
+        "fasting rules": "Grains avoided; fruits, milk, and vrat foods consumed.",
+        "colors of each day": "Nine special colors followed by devotees in many regions.",
+        "dussehra significance": "Marks the victory of Ram over Ravan and truth over lies."
+      },
+      {
+        "name": "Eid-ul-Fitr",
+        "description": "Festival marking the end of Ramadan, the Islamic month of fasting. A day of prayer, charity (Zakat al-Fitr), family feasts, new clothes, and greeting each other with 'Eid Mubarak'. 🌙🤲",
+        "history": "Observed since early Islamic history; Ramadan concludes with Shawwal month and a communal Eid prayer. Traditions blend local cultures with core Islamic practices.",
+        "rituals": "Morning Eid prayer in congregation, distribution of charity, visiting relatives, festive meals (sweet dishes like seviyan), and exchanging greetings and gifts.",
+        "significance": "Emphasis on gratitude, community solidarity, compassion for the needy, and joyful social bonds.",
+        "fun_fact": "Different countries and regions have their own special Eid dishes — in South Asia seviyan (vermicelli pudding) and sheer khurma are common. 🍽️",
+        "what is it": "A festival marking the end of Ramadan, the holy month of fasting.",
+        "why celebrated": "Celebrates gratitude, charity, and breaking the month-long fast.",
+        "when celebrated": "Observed on the first day of Shawwal after the sighting of the moon.",
+        "main rituals": "Eid prayers, zakat charity, feasting, and meeting relatives.",
+        "special foods": "Sheer khurma, biryani, kebabs, and sweets.",
+        "greeting": "People greet each other with 'Eid Mubarak'.",
+        "importance": "Symbolizes purity, unity, and blessings from Allah.",
+        "charity meaning": "Zakat-ul-Fitr ensures everyone can celebrate the festival.",
+        "why moon important": "Festival begins only after the new moon is sighted.",
+        "what is sehri": "A pre-dawn meal eaten before the daily fast during Ramadan.",
+        "what is iftar": "The meal to break the fast at sunset.",
+        "why charity important": "Ensures that every person can celebrate the festival.",
+        "can non muslims join": "Yes, the festival promotes unity and sharing.",
+        "what is eid prayer": "A special congregational prayer performed in the morning.",
+        "greeting meaning": "‘Eid Mubarak’ means ‘Blessed Eid’.",
+        "foods enjoyed": "Sheer khurma, biryani, kebabs, and sweets."
+      },
+      {
+        "name": "Makar Sankranti / Lohri / Pongal",
+        "description": "Harvest festivals celebrated across India with regional names and customs: Makar Sankranti (pan-India), Lohri (Punjab), Pongal (Tamil Nadu). They mark the Sun's transit into Capricorn (Makara) and the arrival of longer days. ☀️🌾",
+        "history": "Ancient solar observance linked to agricultural cycle; celebrated with kite flying, bonfires, harvest rites and special foods.",
+        "rituals": "Kite flying (Gujarat/Maharashtra), bonfires and folk songs (Lohri), Pongal cooking of new rice and milk (Tamil Nadu), holy dips in rivers in some regions.",
+        "significance": "Thanks for the harvest, community feast and beginning of auspicious agricultural season.",
+        "fun_fact": "Kite-flying festivals in Gujarat and Rajasthan sometimes attract international kite-fliers and competitions. 🪁",
+        "what is it": "A harvest festival celebrated across India under different names.",
+        "why celebrated": "Marks the sun’s transition into Capricorn (Makara) and the end of winter.",
+        "when celebrated": "Observed on 14 January every year.",
+        "sankranti rituals": "Kite flying, sesame sweets, holy dips, and prayers to Surya.",
+        "lohri rituals": "Bonfire worship, folk songs, dancing, and eating jaggery & peanuts.",
+        "pongal rituals": "Cooking the Pongal dish, worshiping Sun God, and cattle blessings.",
+        "importance": "Celebrates harvest season, prosperity, and gratitude to nature.",
+        "foods": "Til ladoo, gur sweets, Pongal dish, popcorn, and traditional snacks.",
+        "why kites flown": "Symbolizes rising above darkness and welcoming sunlight.",
+        "why sesame used": "Til represents warmth, purity, and good health in winter.",
+        "lohri bonfire meaning": "A thanksgiving ritual to nature and a symbol of new beginnings.",
+        "lohri songs meaning": "Folk songs honor farmers and harvest traditions.",
+        "pongal dish meaning": "Represents abundance and gratitude for the harvest.",
+        "why cattle worshipped": "Cows and bulls play a vital role in farming.",
+        "why fixed date": "Based on the solar calendar, so it falls every year on 14 January.",
+        "regional names": "Celebrated as Magh Bihu, Uttarayan, Poush Sankranti, and more."
+      }
+    ]
+  },
+  {
+    "category": "Cuisine",
+    "intent": "INTENT_CUISINE_QUERY",
+    "items": [
+      {
+        "name": "Biryani (Hyderabadi style)",
+        "origin": "Mughal / Deccan fusion — Hyderabad",
+        "ingredients": ["Basmati rice", "Meat (chicken/mutton)", "Saffron", "Yogurt", "Spices", "Fried onions"],
+        "description": "Aromatic layered rice dish cooked on 'dum' (slow steam) combining marinated meat and fragrant rice layered with fried onions, saffron milk and herbs. Rich, complex flavors — a royal dish served on festive occasions. 🍗🍚",
+        "cooking_notes": "Marinate meat with yogurt, spices and herbs; par-cook rice; layer meat and rice with saffron and ghee; seal pot and slow-cook. Achieves tender meat and infused rice aroma.",
+        "significance": "Symbol of hospitality and royal culinary tradition; many regional variants (Lucknowi-Awadh, Kolkata, Malabar) reflect local tastes.",
+        "fun_fact": "Kolkata biryani often includes potato slices — a local variant introduced in 19th century.",
+        "veg version available": "Yes, veg biryani exists and uses vegetables and paneer instead of meat.",
+        "why called dum biryani": "Because rice and meat are slow-cooked together in a sealed pot.",
+         "difference from pulao": "Biryani is layered and dum-cooked; pulao is cooked by mixing everything together.",
+         "special spices used": "Star anise, cardamom, cloves, bay leaf, saffron and biryani masala.",
+        "served with what": "Usually served with mirchi ka salan and raita.",
+        "origin story": "Developed in Mughal kitchens and later mastered in Hyderabad."
+      },
+      {
+        "name": "Dosa & Idli",
+        "origin": "South India (Tamil Nadu/Karnataka)",
+        "ingredients": ["Rice", "Urad dal (black gram)", "Fenugreek (optional)"],
+        "description": "Fermented batter preparations: Dosa is a thin crispy crepe; Idli is a soft steamed cake. Both served with sambar and coconut chutney. Healthy, probiotic-rich breakfast staples. 🥞🍛",
+        "cooking_notes": "Batter fermentation is key — allows leavening and tang. Dosas cooked on hot tava for crispness; idlis steamed for fluffiness.",
+        "significance": "Staples of South Indian cuisine, spread nationwide and globally via restaurants.",
+        "fun_fact": "There are hundreds of dosa variations: masala dosa, rava dosa, neer dosa, set dosa, etc. 🌶️",
+        "gluten free": "Yes, both are naturally gluten-free when made with rice and dal.",
+        "why batter fermented": "Fermentation improves taste, texture and increases probiotics.",
+        "types of dosa": "Masala, rava, neer, set dosa, ghee roast, paper dosa, mysore dosa.",
+        "healthy or not": "Yes, low in fat and easy to digest due to fermentation.",
+        "what served with": "Coconut chutney, tomato chutney, sambar, and pudi.",
+        "why idli soft": "Steaming and proper fermentation make them fluffy and airy."
+      },
+      {
+        "name": "Rajma Chawal",
+        "origin": "North India (Punjab)",
+        "ingredients": ["Red kidney beans", "Onion", "Tomato", "Garlic", "Garam masala", "Rice"],
+        "description": "Comforting curry of slow-cooked rajma (kidney beans) in a spicy, tangy masala served over steamed rice. Hearty, protein-rich home food, widely loved across the subcontinent. 🍛🍚",
+        "cooking_notes": "Soak rajma overnight, pressure-cook until soft; prepare onion-tomato gravy with spices; simmer beans in gravy to absorb flavors; serve hot with rice.",
+        "significance": "Classic homely dish, staple in Punjabi households and popular across India.",
+        "fun_fact": "In Delhi and North India, 'Rajma Chawal' is considered the ultimate comfort weekend dish. 😋",
+        "which rajma best": "Jammu rajma and Chitra rajma are considered the most flavorful.",
+        "why soak rajma": "Soaking softens the beans and reduces cooking time.",
+        "thick gravy how": "Blend some cooked rajma and add to the gravy for thickness.",
+        "served with what": "Usually enjoyed with steamed rice, salad, and pickle.",
+        "spices used": "Coriander, cumin, garam masala, red chili, turmeric, kasuri methi.",
+        "is it nutritious": "Yes, rich in protein, iron, and fiber."
+      },
+      {
+        "name": "Litti Chokha",
+        "origin": "Bihar / Eastern UP",
+        "ingredients": ["Wheat flour", "Sattu (roasted gram flour)", "Spices", "Brinjal", "Tomato", "Potato"],
+        "description": "Litti are dough balls stuffed with spiced sattu, roasted or baked and topped with ghee; Chokha is a spiced mash of roasted brinjal/tomato/potato. Rustic, smoky flavours — iconic eastern Indian comfort food. 🔥🍽️",
+        "cooking_notes": "Stuff dough with sattu-masala, seal and roast; serve hot with chokha and ghee.",
+        "significance": "Cultural pride of Bihar; often associated with rural foodways and festivals.",
+        "fun_fact": "Authentic litti is roasted over cow-dung cakes or charcoal for the characteristic smoky flavor.",
+        "healthiness": "High in fiber and protein due to sattu filling.",
+        "how chokha made": "Roast brinjal, tomato, and potatoes; mash with mustard oil and spices.",
+        "is it spicy": "Mild to medium spicy depending on mustard oil and green chilies.",
+        "served with": "Best eaten with lots of desi ghee.",
+        "festival link": "Commonly eaten during Chhath and other rural celebrations.",
+        "modern variations": "Paneer litti, cheese litti, and oven-baked litti are popular."
+      },
+      {
+        "name": "Fish Curry (Bengali Machher Jhol)",
+        "origin": "Bengal (West Bengal & Bangladesh)",
+        "ingredients": ["Fresh fish (rohu/katla)", "Mustard oil", "Turmeric", "Tomato", "Potato", "Panch phoron (five-spice)"],
+        "description": "Light, spicy-tangy fish curry cooked in mustard oil with simple spices and potatoes. Emphasizes fresh river fish and delicate balance of flavors — everyday comfort on Bengali plates. 🐟🍲",
+        "cooking_notes": "Fry fish lightly; prepare onion-tomato-based broth with turmeric and panch phoron; simmer fish in the broth just until cooked.",
+        "significance": "Fish & rice is a core dietary and cultural pair in eastern India; associated with festivals and everyday meals.",
+        "fun_fact": "In Bengali households fish is often the centerpiece of celebratory meals and important guest feasts.",
+        "best fish used": "Rohu, katla, and fresh river fish are preferred.",
+        "why mustard oil used": "Adds aroma and authentic Bengali flavor.",
+        "spice level": "Usually mild, but can be made spicy with green chilies.",
+        "served with": "Traditionally eaten with steamed rice.",
+        "why potatoes added": "Potatoes absorb flavor and are traditional in many Bengali curries.",
+        "festival link": "Commonly prepared during Durga Puja and special family gatherings."
+      }
+    ]
+  },
+  {
+    "category": "Languages",
+    "intent": "INTENT_LANGUAGE_QUERY",
+    "items": [
+      {
+        "name": "Hindi",
+        "family": "Indo-Aryan",
+        "script": "Devanagari",
+        "region": "North & Central India",
+        "keyword":"",
+        "description": "One of India's principal official languages with deep modern literary, film and media presence. Derived from Sanskrit with borrowings from Persian, Arabic and English. Used in administration, education and popular culture. 🗣️📚",
+        "fact": "Spoken by hundreds of millions; Hindi film industry (Bollywood) amplifies its global cultural reach.",
+        "significance": "Unifying lingua franca in many regions; extensive modern literature and mass media presence.",
+        "where spoken": "Primarily in Uttar Pradesh, Delhi, Bihar, Rajasthan, MP, Haryana.",
+        "language family": "Belongs to the Indo-European family.",
+        "famous literature": "Works of Premchand, Kabir, Tulsidas, Harivansh Rai Bachchan.",
+        "difficulty level": "Moderate difficulty for English speakers.",
+        "popular greeting": "‘Namaste’ meaning respectful hello.",
+        "importance": "One of India’s official languages and widely used in media/films."
+      },
+      {
+        "name": "Bengali",
+        "family": "Indo-Aryan",
+        "script": "Bengali script",
+        "region": "West Bengal, Bangladesh",
+        "description": "A rich literary language with a famed poetic and cultural tradition (Tagore, Nazrul). Known for melodious phonetics and vibrant folk arts, it is central to Bengali identity. 📖🎶",
+        "fact": "Rabindranath Tagore's Nobel-winning works boosted global recognition of Bengali literature.",
+        "significance": "Strong film, music and literary tradition; major cultural festivals like Durga Puja revolve around Bengali language arts.",
+        "what is it": "An Indo-Aryan language spoken in West Bengal, Bangladesh and Tripura.",
+        "where spoken": "West Bengal, Bangladesh, Tripura, Assam (Barak Valley).",
+        "language family": "Part of the Eastern Indo-Aryan group.",
+        "famous literature": "Rabindranath Tagore, Bankim Chandra Chattopadhyay.",
+        "popular greeting": "‘Nomoskar’ meaning hello with respect.",
+        "cultural link": "Strongly tied to music, poetry, and Durga Puja traditions.",
+        "fun_fact": "Only language of a national anthem written by a Nobel laureate."
+      }, 
+      {
+        "name": "Tamil",
+        "family": "Dravidian",
+        "script": "Tamil script",
+        "region": "Tamil Nadu, Sri Lanka",
+        "description": "One of the world's oldest living classical languages with continuous literary history over two millennia. Deep classical grammar (Tolkāppiyam) and modern vibrant cinema/literature. 🕉️📜",
+        "fact": "Tamil has ancient Sangam literature (classical poetry) dating back thousands of years.",
+        "significance": "Cultural anchor for Tamil identity globally (Tamil diaspora), important in classical music and dance traditions.",
+        "what is it": "A classical Dravidian language with over 2000-year-old history.",
+        "where spoken": "Mainly in Tamil Nadu, Sri Lanka, Singapore, and Malaysia.",
+        "language family": "Belongs to the Dravidian language group.",
+        "famous literature": "Sangam poetry, Thirukkural by Thiruvalluvar.",
+        "popular greeting": "‘Vanakkam’ used as a respectful greeting.",
+        "importance": "One of the world’s oldest continuously spoken languages.",
+        "fun_fact": "Recognized as a classical language due to ancient literary tradition."
+      },
+      {
+        "name": "Punjabi",
+        "family": "Indo-Aryan",
+        "script": "Gurmukhi (India), Shahmukhi (Pakistan)",
+        "region": "Punjab",
+        "description": "Lively language of Punjab known for energetic music (Bhangra), folk poetry and Sikh religious literature. Uses Gurmukhi script in Indian Punjab and Shahmukhi (Perso-Arabic) in Pakistan. 🥁💃",
+        "fact": "Punjabi devotional literature includes parts of Guru Granth Sahib — central to Sikhism.",
+        "significance": "Strong oral tradition, music, dance and diaspora presence; widely spoken in NW India and abroad.",
+        "what is it": "An Indo-Aryan language spoken mainly in the Punjab region of India and Pakistan.",
+        "where spoken": "Primarily in Punjab, Haryana, Delhi, Pakistan’s Punjab, and by the global Punjabi diaspora.",
+        "language family": "Belongs to the Indo-European family under the Indo-Aryan branch.",
+        "why two scripts": "Because Indian Punjab uses the Sikh-influenced Gurmukhi script, while Pakistan uses a Perso-Arabic script.",
+        "famous literature": "Guru Granth Sahib hymns, Waris Shah’s ‘Heer’, and poetry of Shiv Kumar Batalvi.",
+        "greeting": "‘Sat Sri Akal’ is the common Sikh greeting; ‘Namaste’ and ‘Salaam’ also used.",
+        "famous dialects": "Majhi, Doabi, Malwai, and Pothohari are major dialects.",
+        "importance": "Culturally important due to its role in Sikhism, Punjabi music, and Bhangra.",
+        "associated traditions": "Linked to Bhangra, Gidda, folk tales, and Sikh religious practices.",
+        "status in india": "An official language of Punjab and recognized in the Indian constitution.",
+        "status in pakistan": "Most widely spoken language in Pakistan, though not the official one.",
+        "why popular worldwide": "Due to large Punjabi communities in Canada, UK, USA, and Australia.",
+        "film industry": "Has a strong regional cinema called Pollywood.",
+        "script meaning": "‘Gurmukhi’ means ‘from the mouth of the Guru’.",
+        "cultural link": "Deeply tied to festivals like Lohri, Vaisakhi, and Gurpurabs.",
+        "music influence": "Known worldwide for Punjabi pop, Bhangra, and Sufi music.",
+        "easy to learn": "Phonetically consistent script makes reading Gurmukhi easier.",
+        "unique feature": "One of the few Indian languages with tonal pronunciation.",
+        "famous writers": "Bhai Vir Singh, Amrita Pritam, and Prof. Mohan Singh.",
+        "literary awards": "Punjabi authors have received Sahitya Akademi and Jnanpith awards."
+      },
+      {
+        "name": "Gujarati",
+        "family": "Indo-Aryan",
+        "region": "Gujarat",
+        "description": "Language of commerce and culture in Gujarat; rich poetic heritage and colourful folk traditions (Garba). It is also the mother tongue of leaders like Mahatma Gandhi. 📜🎉",
+        "fact": "Gujarati has a strong mercantile vocabulary reflecting Gujarat's historical trade networks.",
+        "significance": "Important regional literature and business communities in India and diaspora centers worldwide.",
+        "what is it": "An Indo-Aryan language spoken mainly in the state of Gujarat.",
+        "script used": "Written in the Gujarati script, derived from Devanagari but without the top line.",
+        "where spoken": "Gujarat, Daman & Diu, Dadra & Nagar Haveli, and by large diaspora communities worldwide.",
+        "language family": "Part of the Western Indo-Aryan branch of the Indo-European family.",
+        "famous literature": "Works of Narmad, Umashankar Joshi, and Pannalal Patel.",
+        "popular greeting": "‘Kem Cho?’ meaning ‘How are you?’",
+        "dialects": "Major dialects include Surati, Kathiyawadi, Charotari, and Gamadi.",
+        "script uniqueness": "The script does not have the horizontal line seen in Devanagari.",
+        "cultural link": "Strongly associated with Garba, Dandiya, and Jain/Swaminarayan traditions.",
+        "importance": "One of the 22 official languages of India with rich commercial and literary heritage.",
+        "diaspora presence": "Widely spoken in East Africa, UK, USA, and the Middle East due to migration.",
+        "why easy to learn": "Phonetic spelling and consistent pronunciation make it beginner-friendly.",
+        "famous works": "‘Jai Somnath’, ‘Saraswatichandra’, and folk literature from Saurashtra.",
+        "modern usage": "Widely used in business, cinema (Dhollywood), and digital content.",
+        "education significance": "Taught in schools across Gujarat and used in government communication.",
+        "music tradition": "Known for devotional bhajans, folk songs, and Garba music.",
+        "food connection": "Language is often tied to vegetarian cuisine culture like dhokla and thepla.",
+        "festivals linked": "Navratri, Uttarayan, and Janmashtami have strong Gujarati cultural ties.",
+        "unique feature": "Uses distinct retroflex consonants and rhythmic intonation.",
+        "religious relevance": "Important in Jain literature and Vaishnav bhakti traditions."
+      }
+    ]
+  },
+  {
+    "category": "Personalities",
+    "intent": "INTENT_PERSON_QUERY",
+    "items": [
+      {
+        "name": "Mahatma Gandhi",
+        "birth": "2 October 1869, Porbandar, Gujarat",
+        "description": "Leader of India's independence movement using non-violence (Ahimsa) and civil disobedience (Satyagraha). Championed simplicity, self-reliance (khadi) and communal harmony. ✊🕊️",
+        "major_contributions": "Led Non-Cooperation Movement, Salt March (Dandi), and Quit India Movement; inspired global civil-rights leaders like MLK and Mandela.",
+        "legacy": "Considered 'Father of the Nation' in India; his ideals continue to influence social and political movements worldwide.",
+        "fun_fact": "Gandhi corresponded widely with global leaders and wrote extensively — 'My Experiments with Truth' is his autobiography.",
+        "who is he": "Leader of India's freedom struggle known for non-violence and truth.",
+        "birth details": "Born on 2 October 1869 in Porbandar, Gujarat.",
+        "role in freedom": "Led movements like Non-Cooperation, Civil Disobedience, and Quit India.",
+        "principles": "Believed in Ahimsa (non-violence) and Satyagraha (truthful resistance).",
+        "title meaning": "Called 'Father of the Nation' for his role in India's liberation.",
+        "education": "Studied law in London before practicing in South Africa.",
+        "death": "Assassinated on 30 January 1948 in Delhi.",
+        "famous works": "Wrote 'My Experiments with Truth', promoting moral living."
+      },
+      {
+        "name": "Dr. A. P. J. Abdul Kalam",
+        "birth": "15 October 1931, Rameswaram, Tamil Nadu",
+        "description": "Renowned aerospace scientist and the 11th President of India (2002–2007). Key figure in India's civilian space program and missile development — nicknamed 'Missile Man of India'. 🚀🇮🇳",
+        "major_contributions": "Led projects at ISRO and DRDO; contributed to India's Pokhran-II nuclear tests; advocated education and youth empowerment.",
+        "legacy": "Beloved educator-president who inspired youth with vision 'Ignited Minds' and 'Vision 2020'.",
+        "fun_fact": "Kalam loved interacting with students; he often visited colleges and wrote motivational letters to young people.",
+        "who is he": "Aerospace scientist and 11th President of India known as the 'Missile Man'.",
+        "birth details": "Born on 15 October 1931 in Rameswaram, Tamil Nadu.",
+        "scientific role": "Led India's missile and nuclear programs including Agni and Prithvi.",
+        "president role": "Served as President from 2002 to 2007, respected for humility.",
+        "contribution": "Played a key role in Pokhran-II nuclear tests.",
+        "vision": "Promoted youth empowerment and the Vision 2020 plan.",
+        "famous books": "Wrote 'Wings of Fire' and 'Ignited Minds'.",
+        "death": "Passed away on 27 July 2015 while delivering a lecture."
+      },
+      {
+        "name": "Dr. B. R. Ambedkar",
+        "birth": "14 April 1891, Mhow (Madhya Pradesh)",
+        "description": "Principal architect of the Indian Constitution, champion of social justice and Dalit rights. Scholar, jurist and social reformer who fought caste discrimination. ⚖️📘",
+        "major_contributions": "Chairman of the Drafting Committee of Indian Constitution; campaigned against untouchability and for legal equality.",
+        "legacy": "A central figure in Indian social reform; Ambedkar Jayanti celebrated widely; numerous laws and policies inspired by his thought.",
+        "fun_fact": "Ambedkar earned multiple doctorates from Columbia University and the London School of Economics.",
+        "who is he": "Principal architect of the Indian Constitution and a social reformer.",
+        "birth details": "Born on 14 April 1891 in Mhow, Madhya Pradesh.",
+        "role in constitution": "Drafted and shaped the Indian Constitution as the first Law Minister.",
+        "education": "Earned doctorates from Columbia University and London School of Economics.",
+        "fight for equality": "Worked for Dalit rights, social justice, and human dignity.",
+        "conversion event": "Converted to Buddhism with followers in 1956.",
+        "importance": "Symbol of social empowerment and modern Indian democracy.",
+        "death": "Died on 6 December 1956 in Delhi."
+
+      },
+      {
+        "name": "Subhas Chandra Bose (Netaji)",
+        "birth": "23 January 1897, Cuttack, Odisha",
+        "description": "Charismatic freedom fighter who formed the Indian National Army (INA) and sought international support to free India from British rule. Famous for the slogan 'Give me blood, and I will give you freedom.' 🇮🇳🔥",
+        "major_contributions": "Led INA, organized Indian volunteers and fought alongside Axis-era resources to attempt to liberate India; remains a controversial but revered figure.",
+        "legacy": "Netaji is an enduring symbol of militant nationalism and patriotism for many Indians.",
+        "fun_fact": "INA trials after World War II galvanized Indian public opinion and contributed to the independence movement's momentum.",
+        "who is he": "Revolutionary freedom fighter who led the Indian National Army (INA).",
+        "birth details": "Born on 23 January 1897 in Cuttack, Odisha.",
+        "freedom role": "Formed the INA to militarily fight for India’s independence.",
+        "slogan": "Known for the slogan 'Give me blood, and I will give you freedom'.",
+        "leadership": "Led the Azad Hind Government in exile.",
+        "ideology": "Believed freedom could be achieved through armed struggle.",
+        "mystery": "Death remains unclear, widely believed to have died in 1945 air crash.",
+        "inspiration": "Symbol of courage, patriotism, and national pride."
+      },
+      {
+        "name": "Indira Gandhi",
+        "birth": "19 November 1917, Allahabad (Prayagraj)",
+        "description": "First and (to date) only woman Prime Minister of India; centralizing, controversial leader known for decisive policies and the Emergency (1975–77). 👩‍⚖️🏛️",
+        "major_contributions": "Green Revolution acceleration, nationalization policies, and leadership during the 1971 India-Pakistan war leading to Bangladesh's creation.",
+        "legacy": "A polarizing figure — credited with strengthening India's global standing but criticized for authoritarian measures during Emergency.",
+        "fun_fact": "She was the daughter of Jawaharlal Nehru; politics was central to her life from an early age.",
+        "who is she": "First woman Prime Minister of India known for strong leadership.",
+        "birth details": "Born on 19 November 1917 in Allahabad, Uttar Pradesh.",
+        "political role": "Served as Prime Minister from 1966–77 and 1980–84.",
+        "war leadership": "Led India to victory in the 1971 war, creating Bangladesh.",
+        "green revolution": "Introduced policies that boosted India's agricultural production.",
+        "emergency period": "Declared Emergency from 1975–77, a controversial time in Indian politics.",
+        "assassination": "Killed on 31 October 1984 by her own security guards."
+      }
+    ]
+  }
+]

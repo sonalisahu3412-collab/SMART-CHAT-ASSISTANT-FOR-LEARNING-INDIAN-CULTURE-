@@ -1,0 +1,305 @@
+{
+  "chats": [
+    {
+      "id": "114a1bb9-ba08-430e-9e82-b27dc03419ad",
+      "created_at": "2025-11-29T22:13:11.124554",
+      "first_question": "diwali",
+      "messages": [
+        {
+          "sender": "user",
+          "text": "diwali",
+          "ts": "2025-12-02T10:00:09.681999"
+        },
+        {
+          "sender": "bot",
+          "text": "Diwali: Deepavali — the five-day Festival of Lights celebrated across India and the Indian diaspora. Symbolizes victory of light over darkness, knowledge over ignorance, and good over evil. Homes are cleaned, lamps (diyas) are lit, rangoli made, sweets exchanged and families gather. 🪔✨",
+          "ts": "2025-12-02T10:00:09.682136"
+        },
+        {
+          "sender": "user",
+          "text": "detail of diwali",
+          "ts": "2025-12-02T10:00:49.834014"
+        },
+        {
+          "sender": "bot",
+          "text": "Name: Diwali\nHistory: Rooted in multiple regional legends: return of Rama to Ayodhya after exile (Ramayana), Krishna's victory over Narakasura in some regions; also linked to Lakshmi worship for prosperity. Evolved over centuries with layered meanings across communities.\nDescription: Deepavali — the five-day Festival of Lights celebrated across India and the Indian diaspora. Symbolizes victory of light over darkness, knowledge over ignorance, and good over evil. Homes are cleaned, lamps (diyas) are lit, rangoli made, sweets exchanged and families gather. 🪔✨\nSignificance: Cultural unity festival — bridges religious and social communities. Major economic period (shopping season) and strong emotional resonance as time for family reunions.\nFun Fact: Diwali business turnover in India is huge every year — retailers and markets prepare for this season months in advance. 🎁\nDescription: Deepavali — the five-day Festival of Lights celebrated across India and the Indian diaspora. Symbolizes victory of light over darkness, knowledge over ignorance, and good over evil. Homes are cleaned, lamps (diyas) are lit, rangoli made, sweets exchanged and families gather. 🪔✨\nRituals: Dhanteras (wealth rituals), Choti Diwali/Holika, Lakshmi Puja (main Diwali night), Govardhan Puja, Bhai Dooj. Activities include lighting oil lamps, fireworks (where permitted), family feasts and gift exchanges.",
+          "ts": "2025-12-02T10:00:49.834124"
+        },
+        {
+          "sender": "user",
+          "text": "whose pooja is done on diwali",
+          "ts": "2025-12-02T10:01:39.966118"
+        },
+        {
+          "sender": "bot",
+          "text": "Diwali: Deepavali — the five-day Festival of Lights celebrated across India and the Indian diaspora. Symbolizes victory of light over darkness, knowledge over ignorance, and good over evil. Homes are cleaned, lamps (diyas) are lit, rangoli made, sweets exchanged and families gather. 🪔✨",
+          "ts": "2025-12-02T10:01:39.966198"
+        },
+        {
+          "sender": "user",
+          "text": "what do we eat on diwali",
+          "ts": "2025-12-02T10:03:55.492026"
+        },
+        {
+          "sender": "bot",
+          "text": "Diwali: Deepavali — the five-day Festival of Lights celebrated across India and the Indian diaspora. Symbolizes victory of light over darkness, knowledge over ignorance, and good over evil. Homes are cleaned, lamps (diyas) are lit, rangoli made, sweets exchanged and families gather. 🪔✨",
+          "ts": "2025-12-02T10:03:55.492170"
+        },
+        {
+          "sender": "user",
+          "text": "taj mahal story",
+          "ts": "2025-12-03T22:26:31.591343"
+        },
+        {
+          "sender": "bot",
+          "text": "Taj Mahal: Taj Mahal ek perfectly symmetrical white marble mausoleum hai jisme huge 73m dome, char minarets, charbagh gardens, reflecting pool, pietra dura inlay stones, Quranic calligraphy aur Persian-inspired layout hai. Pura structure ek floating palace jaisa lagta hai kyunki white marble sunlight ke hisab se shades change karta rehta hai.",
+          "ts": "2025-12-03T22:26:31.591554"
+        },
+        {
+          "sender": "user",
+          "text": "taj mahal story",
+          "ts": "2025-12-03T22:39:07.056577"
+        },
+        {
+          "sender": "bot",
+          "text": "Taj Mahal: The Taj Mahal is a perfectly symmetrical white marble mausoleum with a grand 73-meter central dome, four minarets, Persian-style charbagh gardens, a long reflecting pool, intricate pietra dura inlay work, and beautiful Qur’anic calligraphy. Its white marble changes shades with the sunlight, giving it a dreamlike appearance throughout the day.",
+          "ts": "2025-12-03T22:39:07.056863"
+        },
+        {
+          "sender": "user",
+          "text": "history of taj mahal",
+          "ts": "2025-12-03T22:40:00.934334"
+        },
+        {
+          "sender": "bot",
+          "text": "Taj Mahal: The Taj Mahal was commissioned in 1632 CE by the Mughal Emperor Shah Jahan in memory of his beloved wife Mumtaz Mahal, who died during childbirth. Construction continued for 22 years (1632–1653). More than 20,000 artisans, craftsmen, calligraphers, engineers, and workers from across India and Asia contributed. The Taj Mahal represents the highest achievement of Mughal architecture, blending Persian, Islamic, Central Asian, and Indian styles into one masterpiece.",
+          "ts": "2025-12-03T22:40:00.934450"
+        },
+        {
+          "sender": "user",
+          "text": "when taj mahal built",
+          "ts": "2025-12-03T22:40:38.499272"
+        },
+        {
+          "sender": "bot",
+          "text": "Taj Mahal: 1632–1653 CE",
+          "ts": "2025-12-03T22:40:38.499331"
+        },
+        {
+          "sender": "user",
+          "text": "construction time taj mahal",
+          "ts": "2025-12-03T22:41:28.229946"
+        },
+        {
+          "sender": "bot",
+          "text": "Taj Mahal: The entire project took around 22 years. The main mausoleum was completed in 1648, while the full complex including the garden, mosque, and gateway was finished in 1653.",
+          "ts": "2025-12-03T22:41:28.230025"
+        },
+        {
+          "sender": "user",
+          "text": "for whom shah jahan built the taj mahal",
+          "ts": "2025-12-03T22:42:38.404190"
+        },
+        {
+          "sender": "bot",
+          "text": "Taj Mahal: The Taj Mahal is a perfectly symmetrical white marble mausoleum with a grand 73-meter central dome, four minarets, Persian-style charbagh gardens, a long reflecting pool, intricate pietra dura inlay work, and beautiful Qur’anic calligraphy. Its white marble changes shades with the sunlight, giving it a dreamlike appearance throughout the day.",
+          "ts": "2025-12-03T22:42:38.404311"
+        },
+        {
+          "sender": "user",
+          "text": "height of taj mahal dome",
+          "ts": "2025-12-03T22:45:03.084701"
+        },
+        {
+          "sender": "bot",
+          "text": "Taj Mahal: The central dome rises to about 73 meters (240 ft). The dome is topped with a large finial originally made of solid gold, later replaced with a bronze-gold alloy.",
+          "ts": "2025-12-03T22:45:03.084865"
+        },
+        {
+          "sender": "user",
+          "text": "how many artisans work",
+          "ts": "2025-12-03T22:46:07.071409"
+        },
+        {
+          "sender": "bot",
+          "text": "Taj Mahal: Over 20,000 skilled workers took part, including stonecutters, masons, marble polishers, carpenters, sculptors, inlay artists, calligraphers, and engineers.",
+          "ts": "2025-12-03T22:46:07.073409"
+        },
+        {
+          "sender": "user",
+          "text": "shape of taj mahal",
+          "ts": "2025-12-04T10:48:29.280551"
+        },
+        {
+          "sender": "bot",
+          "text": "Taj Mahal: The Taj Mahal is a perfectly symmetrical white marble mausoleum with a grand 73-meter central dome, four minarets, Persian-style charbagh gardens, a long reflecting pool, intricate pietra dura inlay work, and beautiful Qur’anic calligraphy. Its white marble changes shades with the sunlight, giving it a dreamlike appearance throughout the day.",
+          "ts": "2025-12-04T10:48:29.280837"
+        },
+        {
+          "sender": "user",
+          "text": "who built it",
+          "ts": "2025-12-04T10:48:45.757141"
+        },
+        {
+          "sender": "bot",
+          "text": "Taj Mahal: Shah Jahan",
+          "ts": "2025-12-04T10:48:45.758685"
+        },
+        {
+          "sender": "user",
+          "text": "where it is located",
+          "ts": "2025-12-04T10:49:05.730179"
+        },
+        {
+          "sender": "bot",
+          "text": "Taj Mahal: The Taj Mahal is located on the south bank of the Yamuna River in Agra, Uttar Pradesh, India.",
+          "ts": "2025-12-04T10:49:05.731010"
+        },
+        {
+          "sender": "user",
+          "text": "in which country",
+          "ts": "2025-12-04T10:49:18.540116"
+        },
+        {
+          "sender": "bot",
+          "text": "Taj Mahal: The Taj Mahal is a perfectly symmetrical white marble mausoleum with a grand 73-meter central dome, four minarets, Persian-style charbagh gardens, a long reflecting pool, intricate pietra dura inlay work, and beautiful Qur’anic calligraphy. Its white marble changes shades with the sunlight, giving it a dreamlike appearance throughout the day.",
+          "ts": "2025-12-04T10:49:18.542079"
+        },
+        {
+          "sender": "user",
+          "text": "why it was built",
+          "ts": "2025-12-04T10:49:46.269342"
+        },
+        {
+          "sender": "bot",
+          "text": "Taj Mahal: The Taj Mahal is a perfectly symmetrical white marble mausoleum with a grand 73-meter central dome, four minarets, Persian-style charbagh gardens, a long reflecting pool, intricate pietra dura inlay work, and beautiful Qur’anic calligraphy. Its white marble changes shades with the sunlight, giving it a dreamlike appearance throughout the day.",
+          "ts": "2025-12-04T10:49:46.271123"
+        },
+        {
+          "sender": "user",
+          "text": "how many pillar ?",
+          "ts": "2025-12-04T10:50:37.536600"
+        },
+        {
+          "sender": "bot",
+          "text": "Qutub Minar: A tapering 73 m tall brick minaret with five storeys, balconies, intricate carvings and inscriptions mixing Qur'anic text and ornamental motifs. Sits within a complex that includes the Iron Pillar and Quwwat-ul-Islam Mosque. 🕌🗼",
+          "ts": "2025-12-04T10:50:37.537330"
+        },
+        {
+          "sender": "user",
+          "text": "how many pillar in taj mahal",
+          "ts": "2025-12-04T10:51:13.209611"
+        },
+        {
+          "sender": "bot",
+          "text": "Taj Mahal: The Taj Mahal is a perfectly symmetrical white marble mausoleum with a grand 73-meter central dome, four minarets, Persian-style charbagh gardens, a long reflecting pool, intricate pietra dura inlay work, and beautiful Qur’anic calligraphy. Its white marble changes shades with the sunlight, giving it a dreamlike appearance throughout the day.",
+          "ts": "2025-12-04T10:51:13.209802"
+        },
+        {
+          "sender": "user",
+          "text": "where spoken bengali",
+          "ts": "2025-12-10T13:11:16.043638"
+        },
+        {
+          "sender": "bot",
+          "text": "Bengali: A rich literary language with a famed poetic and cultural tradition (Tagore, Nazrul). Known for melodious phonetics and vibrant folk arts, it is central to Bengali identity. 📖🎶",
+          "ts": "2025-12-10T13:11:16.043727"
+        },
+        {
+          "sender": "user",
+          "text": "why flag hoisted here",
+          "ts": "2025-12-10T13:25:46.271395"
+        },
+        {
+          "sender": "bot",
+          "text": "Red Fort: Massive red-sandstone citadel with enclosing walls, gateways (Lahori Gate, Delhi Gate), palaces (Diwan-i-Aam, Diwan-i-Khas), private royal quarters and gardens following Mughal charbagh-inspired layouts. It combines fortification with luxurious palace architecture. 🧱🏰",
+          "ts": "2025-12-10T13:25:46.273335"
+        }
+      ]
+    }
+  ],
+  "score": 19,
+  "language": "en",
+  "_last_quiz": [
+    {
+      "id": "e775733a-c9e9-4ee3-aab0-b581da80f9d0",
+      "question": "What is the what is choti diwali of 'Diwali'?",
+      "options": [
+        "The day before the...",
+        "The day before the...",
+        "The day before the...",
+        "The day before the main festival, linked to Krishna’s victory over Narakasura."
+      ],
+      "answer": "The day before the main festival, linked to Krishna’s victory over Narakasura.",
+      "meta": {
+        "name": "Diwali",
+        "category": "Festivals",
+        "key": "what is choti diwali"
+      }
+    },
+    {
+      "id": "8132acc3-dc2f-4c0b-a4c1-07426826ff55",
+      "question": "What is the script of 'Bengali'?",
+      "options": [
+        "Tamil script",
+        "Gurmukhi (India), Shahmukhi (Pakistan)",
+        "Devanagari",
+        "Bengali script"
+      ],
+      "answer": "Bengali script",
+      "meta": {
+        "name": "Bengali",
+        "category": "Languages",
+        "key": "script"
+      }
+    },
+    {
+      "id": "54134285-a6f9-4952-bf36-cd8c602224a0",
+      "question": "What is the origin of 'Litti Chokha'?",
+      "options": [
+        "South India (Tamil Nadu/Karnataka)",
+        "Bengal (West Bengal & Bangladesh)",
+        "Mughal / Deccan fusion — Hyderabad",
+        "Bihar / Eastern UP"
+      ],
+      "answer": "Bihar / Eastern UP",
+      "meta": {
+        "name": "Litti Chokha",
+        "category": "Cuisine",
+        "key": "origin"
+      }
+    },
+    {
+      "id": "e341d33b-9c4f-4eb1-95e0-4414de34e272",
+      "question": "What is the origin of 'Biryani (Hyderabadi style)'?",
+      "options": [
+        "South India (Tamil Nadu/Karnataka)",
+        "Bengal (West Bengal & Bangladesh)",
+        "Mughal / Deccan fusion — Hyderabad",
+        "Bihar / Eastern UP"
+      ],
+      "answer": "Mughal / Deccan fusion — Hyderabad",
+      "meta": {
+        "name": "Biryani (Hyderabadi style)",
+        "category": "Cuisine",
+        "key": "origin"
+      }
+    },
+    {
+      "id": "c3192a10-ee9c-49b0-880e-976cd5f7b34e",
+      "question": "What is the script of 'Punjabi'?",
+      "options": [
+        "Bengali script",
+        "Gurmukhi (India), Shahmukhi (Pakistan)",
+        "Devanagari",
+        "Tamil script"
+      ],
+      "answer": "Gurmukhi (India), Shahmukhi (Pakistan)",
+      "meta": {
+        "name": "Punjabi",
+        "category": "Languages",
+        "key": "script"
+      }
+    }
+  ]
+}
